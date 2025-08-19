@@ -17,6 +17,7 @@
 
 ## Estrutura do projeto
 
+```
 etl-project/
 │── data/                 # arquivos csvs/excels
 │   ├── titanic.csv
@@ -35,12 +36,14 @@ etl-project/
 │── main.py               # ponto principal do trabalho
 │── README.md
 │── requirements.txt
+```
 
-
+```
 -etl/ : código principal
 -data/ : arquivos de entrada/saída
 -testes/ : testes unitários
 -notebooks/ : notebooks de demonstração
+```
 
 ## Stack técnica
 * Python 3.10+ -> linguagem escolhida
@@ -49,6 +52,7 @@ etl-project/
 * pytest -> utilizado para os testes
 
 ## Como executar o programa
+```
 1.Criar um ambiente virtual
 python -m venv env
 2.Ativar o ambiente virtual
@@ -57,7 +61,7 @@ env/Scripts/Activate.ps1
 pip install -r requirements.txt
 4.Executar o arquivo principal
 python main.py
-
+```
 
 ## Exemplos disponíveis
 O arquivo CSV adquirido para este exemplo foi disponibilizado pelo site [Stanford](https://web.stanford.edu/class/archive/cs/cs109/cs109.1166/stuff/titanic.csv). Enquanto o arquivo Excel foi gerado através do arquivo csv.
